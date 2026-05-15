@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pymongo
+celery
+elasticsearch>=8,<9
